@@ -1,0 +1,8 @@
+{
+  "name": "Client Lead Management CRM",
+  "description": "A professional Customer Relationship Management (CRM) system for storing, tracking, and converting leads generated from contact forms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
